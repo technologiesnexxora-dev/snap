@@ -1,0 +1,21 @@
+{
+  "name": "prompt-vision",
+  "version": "1.0.0",
+  "description": "An intelligent web application that analyzes an uploaded image and generates rich, detailed, and creative prompts for AI art generation.",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"To run locally, you can use a live server extension or run 'npx serve'. For the API to work, you will need to manually replace 'process.env.API_KEY' in the code or set up a local build process.\"",
+    "build": "esbuild index.tsx --bundle --format=esm --platform=browser --outfile=dist/bundle.js --minify --sourcemap --define:process.env.API_KEY='\"$API_KEY\"'"
+  },
+  "dependencies": {
+    "@google/genai": "^1.27.0",
+    "framer-motion": "^11.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.2"
+  },
+  "author": "World-Class Senior Frontend Engineer",
+  "license": "MIT"
+}

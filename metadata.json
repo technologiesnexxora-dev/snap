@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Architect",
+  "description": "An intelligent web application that analyzes an uploaded image and generates rich, detailed, and creative prompts for AI art generation, content ideation, or creative writing. Features include multiple prompt styles, customization options, and prompt history.",
+  "requestFramePermissions": []
+}
